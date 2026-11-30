@@ -1,0 +1,26 @@
+Validation runtime: R 4.6.0 WebAssembly; survival 3.8-12.
+Command: Rscript --vanilla tests/test_survival.R (executed through webR).
+
+ok 01 - authentic source dimensions and event counts
+ok 02 - follow-up horizon coverage
+ok 03 - stable source-row identity
+ok 04 - outcome variables excluded from predictor terms
+ok 05 - clinically interpretable scaling
+ok 06 - stratified five-fold event balance
+ok 07 - finite model coefficients
+ok 08 - risk horizon monotonicity and probability bounds
+ok 09 - baseline-hazard risk agrees with survival package curves
+ok 10 - early-censored records receive zero scoring weight
+ok 11 - censoring survival independently reconciles with risk-set products
+ok 12 - event-time left limit precedes same-day censoring
+ok 13 - IPCW AUC matches explicit weighted pair enumeration
+ok 14 - Brier score uses original sample denominator
+ok 15 - one held-out prediction per model horizon and patient
+ok 16 - training-only censoring estimates vary across folds
+ok 17 - saved performance reconciles with saved predictions
+ok 18 - repeated validation has complete coverage
+ok 19 - confidence intervals and model diagnostics are recorded
+ok 20 - clean cross-validation reproduces saved risks and assignments
+
+20 tests passed using authentic UCI records.
+Separate clean run: all nine numerical CSV files matched byte-for-byte.

@@ -1,0 +1,10 @@
+"metric","value"
+"records",299
+"deaths",96
+"censored",203
+"missing_values",0
+"followup_min",4
+"followup_max",285
+"events_by_90",69
+"censored_by_90",45
+"followed_beyond_90",185

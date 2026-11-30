@@ -1,0 +1,18 @@
+{
+  "dataset": "Heart Failure Clinical Records",
+  "uci_id": 519,
+  "doi": "10.24432/C5Z89R",
+  "record_url": "https://archive.ics.uci.edu/dataset/519/heart+failure+clinical+records",
+  "archive_url": "https://archive.ics.uci.edu/static/public/519/heart+failure+clinical+records.zip",
+  "release": "No formal version; exact snapshot identified by hashes",
+  "verified_on": "2026-11-16",
+  "status": "Record and archive active; no withdrawal notice observed",
+  "license": "CC BY 4.0",
+  "scope": "Complete original CSV; 299 records, 13 source columns",
+  "archive_bytes": 12421,
+  "archive_sha256": "f0739603e2f9573ffc7d509573cbf9bcb4cc889e4eea0f35a75bec68fc9163d7",
+  "csv_file": "heart_failure_clinical_records_dataset.csv",
+  "csv_bytes": 12239,
+  "csv_sha256": "9c73cea7468ff5d517801ec050fe9993da5912fce4b56f296f8df3b38dd75912",
+  "csv_md5": "690e98e799498994da318807f5c5f476"
+}
