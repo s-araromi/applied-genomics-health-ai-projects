@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "threadpoolctl": "3.6.0",
+  "analysis_threads": 1,
+  "random_seed": 13013
+}

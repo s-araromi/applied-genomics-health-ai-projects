@@ -1,0 +1,11 @@
+Validation environment: Python 3.12.14; exact versions in requirements.txt.
+Command: python3 -m unittest discover -s tests -v
+
+16 tests passed (OK).
+Verified source digest and dimensions, identifier uniqueness, QC counts,
+barcode alignment, normalization mass, invalid-count rejection, empty-library
+rejection, feature eligibility, reconstructed PCA and clusters, size totals,
+parameter-grid identity, marker coverage and summary reconciliation.
+
+Separate clean analysis rerun: all 11 analytical CSV/JSON files matched
+byte-for-byte. Source retrieval verifier accepted the original archive digest.

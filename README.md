@@ -42,6 +42,7 @@ reproducible code, results, interpretation, and limitations.
 | 10 | [Paired RNA-seq glucocorticoid response analysis](genomics-practice-10-r-paired-rnaseq-response/) | R | NCBI GEO GSE52778; Bioconductor airway 1.32.0 | Donor-adjusted negative-binomial modelling, effect-threshold tests, FDR control, VST/PCA, design sensitivity, and donor-omission refits |
 | 11 | [Nested-validated breast-tumor relapse classification](genomics-practice-11-python-nested-relapse-classification/) | Python | NCBI GEO GSE2034 and GPL96 | Five-year endpoint construction, nested cross-validation, regularized classification, calibration, comparator models, bootstrap intervals, and feature stability |
 | 12 | [Patient-independent arrhythmia classification](genomics-practice-12-r-patient-independent-arrhythmia-classification/) | R | PhysioNet MIT-BIH Arrhythmia Database 1.0.0 | WFDB parsing, ECG feature engineering, record-grouped validation, interpretable classification, calibration, ablation, and clustered bootstrap intervals |
+| 13 | [Single-cell PBMC cluster stability](genomics-practice-13-python-single-cell-cluster-stability/) | Python | 10x Genomics PBMC3k, Cell Ranger 1.1.0 | Sparse counts, barcode QC, variable genes, PCA, clustering sensitivity, marker summaries, and subsample stability |
 
 ## Repository organization
 
@@ -56,15 +57,16 @@ instructions, results, and relevant output files.
 
 ## Getting started
 
-Requirements and reproduction commands are documented within each project.
-Project 12 requires R 4.3 or newer and uses base and recommended R packages.
-Its genuine derived PhysioNet feature table supports offline analysis; optional
-source reconstruction downloads approximately 83 MB.
+Project 13 uses Python 3.12 and the pinned requirements. Its original 10x
+Genomics count archive is included for offline reproduction.
 
 ```bash
-cd genomics-practice-12-r-patient-independent-arrhythmia-classification
-Rscript --vanilla tests/test_project12.R
-Rscript --vanilla analyze_arrhythmia.R
+cd genomics-practice-13-python-single-cell-cluster-stability
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+python3 analyze_single_cell.py
 ```
 
 ## Data ethics and reproducibility

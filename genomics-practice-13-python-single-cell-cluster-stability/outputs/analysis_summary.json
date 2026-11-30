@@ -1,0 +1,12 @@
+{
+  "source_cells": 2700,
+  "source_genes": 32738,
+  "retained_cells": 2638,
+  "excluded_cells": 62,
+  "selected_genes": 2000,
+  "primary_clusters": 8,
+  "pca_30_explained_variance": 0.12475834401667202,
+  "mean_subsample_ari": 0.9862331810820365,
+  "min_subsample_ari": 0.9630090500298109,
+  "mean_omitted_cell_ari": 0.9870411393415377
+}

@@ -1,0 +1,16 @@
+component,qc_field,spearman_rho
+1,total_umis,0.18158929354929465
+1,detected_genes,0.10346327956197358
+1,mitochondrial_fraction,0.11152459943139761
+2,total_umis,-0.01983859226772787
+2,detected_genes,-0.2165103446928235
+2,mitochondrial_fraction,-0.13886364152345054
+3,total_umis,-0.09960512630773917
+3,detected_genes,0.11456043361105057
+3,mitochondrial_fraction,0.19487531345876943
+4,total_umis,-0.06197038123187108
+4,detected_genes,0.12133821833372688
+4,mitochondrial_fraction,0.08895480422620772
+5,total_umis,0.28018722734685925
+5,detected_genes,0.24809906004596058
+5,mitochondrial_fraction,-0.13222709123076526

@@ -1,0 +1,14 @@
+{
+  "dataset": "3k PBMCs from a Healthy Donor",
+  "provider": "10x Genomics",
+  "release": "Cell Ranger 1.1.0",
+  "reference_directory": "hg19",
+  "verified_on": "2026-11-09",
+  "status": "Provider release page and archive accessible; no withdrawal or suppression notice",
+  "license": "CC BY 4.0",
+  "record_url": "https://www.10xgenomics.com/datasets/3-k-pbm-cs-from-a-healthy-donor-1-standard-1-1-0",
+  "archive_url": "https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/pbmc3k_filtered_gene_bc_matrices.tar.gz",
+  "bytes": 7621991,
+  "sha256": "847d6ebd9a1ec9a768f2be7e40ca42cbfe75ebeb6d76a4c24167041699dc28b5",
+  "scope": "Complete provider-filtered count matrix; 2700 barcodes, 32738 gene records, one donor"
+}
