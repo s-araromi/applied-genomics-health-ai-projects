@@ -1,0 +1,11 @@
+"partition","aami_class","beats"
+"test","F",387
+"train","F",415
+"test","N",42159
+"train","N",47883
+"test","Q",7
+"train","Q",8
+"test","S",1781
+"train","S",998
+"test","V",3200
+"train","V",3807

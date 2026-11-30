@@ -1,0 +1,9 @@
+"metric","value"
+"records_total",44
+"records_train",23
+"records_test",21
+"feature_rows",100645
+"eligible_binary_rows",99828
+"excluded_F_or_Q_rows",817
+"train_ventricular_beats",3807
+"test_ventricular_beats",3200

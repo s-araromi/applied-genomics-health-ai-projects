@@ -1,0 +1,11 @@
+{
+  "project": "12",
+  "dataset": "MIT-BIH Arrhythmia Database 1.0.0",
+  "records": 44,
+  "train_records": 23,
+  "test_records": 21,
+  "feature_rows": 100645,
+  "eligible_rows": 99828,
+  "bootstrap_replicates": 1000,
+  "seed": 12012
+}

@@ -1,0 +1,21 @@
+ok 01 - record partitions cover 44 unique records
+ok 02 - same-subject records 201 and 202 remain together
+ok 03 - source manifest pins all three files for every record
+ok 04 - reference assessment records active open licensed data
+ok 05 - format 212 genuine prefix decodes to expected ADC values
+ok 06 - genuine header exposes the expected sampling and lead metadata
+ok 07 - genuine annotations decode to published record positions
+ok 08 - AAMI mapping distinguishes normal supraventricular ventricular fusion and paced classes
+ok 09 - derived manifest matches the bundled feature table
+ok 10 - genuine feature table has verified coverage
+ok 11 - binary endpoint excludes only fusion and unclassifiable beats
+ok 12 - training and held-out event counts reconcile
+ok 13 - preprocessing parameters are learned from training rows only
+ok 14 - record-grouped folds never split a record
+ok 15 - metric functions agree with an exact small example
+ok 16 - reported primary metrics reconcile with saved predictions
+ok 17 - bootstrap intervals contain each point estimate
+ok 18 - model ablations show complementary timing and morphology information
+ok 19 - saved figure and report are non-empty
+
+19 tests passed; genuine PhysioNet subset and saved outputs verified.

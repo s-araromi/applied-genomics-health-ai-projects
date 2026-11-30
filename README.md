@@ -41,6 +41,7 @@ reproducible code, results, interpretation, and limitations.
 | 09 | [Cross-cohort lung-tumor expression replication](genomics-practice-09-python-cross-cohort-expression-replication/) | Python | NCBI GEO GSE19804/GPL570 and GSE10072/GPL96 | Cross-platform gene mapping, paired discovery and validation, cluster-robust sensitivity analysis, effect synthesis, heterogeneity assessment, and automated testing |
 | 10 | [Paired RNA-seq glucocorticoid response analysis](genomics-practice-10-r-paired-rnaseq-response/) | R | NCBI GEO GSE52778; Bioconductor airway 1.32.0 | Donor-adjusted negative-binomial modelling, effect-threshold tests, FDR control, VST/PCA, design sensitivity, and donor-omission refits |
 | 11 | [Nested-validated breast-tumor relapse classification](genomics-practice-11-python-nested-relapse-classification/) | Python | NCBI GEO GSE2034 and GPL96 | Five-year endpoint construction, nested cross-validation, regularized classification, calibration, comparator models, bootstrap intervals, and feature stability |
+| 12 | [Patient-independent arrhythmia classification](genomics-practice-12-r-patient-independent-arrhythmia-classification/) | R | PhysioNet MIT-BIH Arrhythmia Database 1.0.0 | WFDB parsing, ECG feature engineering, record-grouped validation, interpretable classification, calibration, ablation, and clustered bootstrap intervals |
 
 ## Repository organization
 
@@ -56,18 +57,14 @@ instructions, results, and relevant output files.
 ## Getting started
 
 Requirements and reproduction commands are documented within each project.
-Project 11 requires Python 3.10 or newer and the pinned packages in
-`requirements.txt`. Its genuine derived GEO matrix supports offline analysis;
-optional reconstruction downloads approximately 84 MB from NCBI GEO.
+Project 12 requires R 4.3 or newer and uses base and recommended R packages.
+Its genuine derived PhysioNet feature table supports offline analysis; optional
+source reconstruction downloads approximately 83 MB.
 
 ```bash
-cd genomics-practice-11-python-nested-relapse-classification
-python3 -m venv .venv
-source .venv/bin/activate
-python3 -m pip install -r requirements.txt
-python3 analyze_breast_relapse.py
-python3 -m unittest discover -s tests -v
-python3 verify_outputs.py
+cd genomics-practice-12-r-patient-independent-arrhythmia-classification
+Rscript --vanilla tests/test_project12.R
+Rscript --vanilla analyze_arrhythmia.R
 ```
 
 ## Data ethics and reproducibility

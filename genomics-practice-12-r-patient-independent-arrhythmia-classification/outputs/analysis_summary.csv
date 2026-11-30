@@ -1,0 +1,16 @@
+"metric","value"
+"train_records",23
+"test_records",21
+"train_eligible_beats",52688
+"test_eligible_beats",47140
+"test_ventricular_beats",3200
+"oof_selected_threshold",0.336348050062898
+"test_AUROC",0.992390496984524
+"test_average_precision",0.947787891305668
+"test_Brier",0.0120912639073186
+"test_sensitivity",0.8821875
+"test_specificity",0.99021392808375
+"test_precision",0.867814325238242
+"test_F1",0.874941887494189
+"test_calibration_intercept",-0.00553624447181637
+"test_calibration_slope",1.39152147953856

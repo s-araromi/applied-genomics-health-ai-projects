@@ -1,0 +1,10 @@
+*.csv text eol=lf
+*.md text eol=lf
+*.R text eol=lf
+*.py text eol=lf
+*.svg text eol=lf
+*.gz binary
+*.png binary
+*.atr binary
+*.dat binary
+tests/fixtures/*.hea -text whitespace=cr-at-eol

@@ -1,0 +1,4 @@
+"model","features","n_test_beats","events","auroc","average_precision","brier"
+"RR timing","prematurity_ratio; pause_ratio",47140,3200,0.943335236970869,0.659737502088728,0.0324226624758113
+"Morphology","qrs_proxy_ms; amplitude_range_mv",47140,3200,0.977381326098088,0.779423284715138,0.0279712051205572
+"Combined","prematurity_ratio; pause_ratio; qrs_proxy_ms; amplitude_range_mv",47140,3200,0.992390496984524,0.947787891305668,0.0120912639073186

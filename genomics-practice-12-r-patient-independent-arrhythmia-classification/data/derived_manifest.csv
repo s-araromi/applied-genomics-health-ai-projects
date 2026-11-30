@@ -1,0 +1,2 @@
+file,size_bytes,sha256,derivation
+beat_features.csv.gz,5730832,a6c456b39e23eb5075f5c6ea98b46733b2cf5b64fe267cba3b4f0558499820a5,R feature definitions applied to the 44 pinned WFDB records; independently reconciled with WFDB 4.2.0

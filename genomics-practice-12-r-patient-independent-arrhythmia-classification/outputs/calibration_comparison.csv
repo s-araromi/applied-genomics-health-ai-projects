@@ -1,0 +1,3 @@
+"probability","brier","calibration_intercept","calibration_slope"
+"Primary uncalibrated",0.0120912639073186,-0.00553624447181637,1.39152147953856
+"OOF Platt sensitivity",0.0146078265646788,0.257519567564757,1.73698271992248

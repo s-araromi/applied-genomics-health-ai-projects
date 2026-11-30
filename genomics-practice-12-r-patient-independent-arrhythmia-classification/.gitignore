@@ -1,0 +1,5 @@
+data/raw/
+data/beat_features_rebuilt.csv.gz
+.Rhistory
+.RData
+.DS_Store

@@ -1,0 +1,6 @@
+"term","description","standardized_coefficient","odds_ratio_per_sd"
+"(Intercept)","Model intercept",-4.61177791049427,0.00993414058500283
+"prematurity_ratio","Previous RR interval divided by local RR median",-1.42205168867258,0.241218603377501
+"pause_ratio","Next RR interval divided by local RR median",0.934649968341719,2.54632200841524
+"qrs_proxy_ms","Threshold-based QRS morphology width proxy",1.47974814164093,4.39183942014446
+"amplitude_range_mv","Peak-to-peak amplitude in the QRS window",0.349150218494443,1.41786216346486

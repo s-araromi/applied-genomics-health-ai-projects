@@ -1,0 +1,9 @@
+item,assessment,evidence,verified_on
+dataset_record,active,PhysioNet MIT-BIH Arrhythmia Database version 1.0.0 page and individual files were accessible,2026-11-02
+dataset_scope,verified,48 approximately half-hour two-channel records from 47 subjects with expert-reviewed annotations,2026-11-02
+analysis_subset,verified,44 named records; paced-dominant records 102 104 107 and 217 excluded,2026-11-02
+sampling,verified,360 samples per second with 11-bit resolution over a 10 mV range,2026-11-02
+annotation_quality,verified,Two cardiologists independently reviewed annotations and resolved disagreements by consensus,2026-11-02
+subject_identity,verified,PhysioNet states that records 201 and 202 originate from the same subject,2026-11-02
+access,open,Anyone may access files subject to the specified license,2026-11-02
+license,ODC-By-1.0,Attribution is required under the Open Data Commons Attribution License version 1.0,2026-11-02
