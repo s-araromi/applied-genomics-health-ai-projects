@@ -1,0 +1,10 @@
+metric,value
+audited_rows,100000.0
+numerically_valid,100000.0
+fatal_rows,0.0
+rows_with_review_flags,25920.0
+source_p_below_5e8,48.0
+minimum_variant_n,50068.0
+maximum_variant_n,322150.0
+point_wald_gap_above_tolerance,37.0
+metadata_fields_requiring_review,6.0

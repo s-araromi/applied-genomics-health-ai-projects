@@ -1,0 +1,22 @@
+{
+  "status": "validated",
+  "scope": "first 100000 unchanged source data rows",
+  "numerical_rows": 100000,
+  "fatal_rows": 0,
+  "flags": {
+    "fractional_n_semantics": 4431,
+    "low_sample_size": 12127,
+    "missing_reference_frequency": 4515,
+    "palindromic_unresolved": 15631
+  },
+  "harmonization_readiness": "blocked: coordinates and study EAF unavailable; palindromes unresolved",
+  "wald_comparison": "review only: rounding and uncertain GC correspondence",
+  "not_executed": [
+    "association fitting",
+    "reference allele alignment",
+    "LD clumping",
+    "PRS",
+    "MR",
+    "fine-mapping"
+  ]
+}

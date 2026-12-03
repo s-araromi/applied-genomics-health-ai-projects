@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "audit.py": "73944060911b5d28adf79c78ee4810d3cf1ed33352b489bdab5b5ce40e83ec73",
+    "config/audit.json": "22e012c088dc7465fc169aa20c0c732e6f5e268ef6ba3e6411d9c23b59727601",
+    "data/giant_bmi_first100000.tsv.gz": "6f9d755fd3be32c745e465b4596b4c1d0a726ebfa2a524f6dd8fe94b2e7ec47c",
+    "data/source_manifest.json": "d998422d7433b2c35c833ef12915b621b1dbcab18fbb5fe19eadf1d2c2c8509b",
+    "data/study_metadata.json": "17d8c303941e0123521634de14d797e69f2fa6ddf92089230cb5191ec4d15263",
+    "environment": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "python": "3.12.15",
+      "scipy": "1.17.0"
+    },
+    "requirements.txt": "d0066322d3ef6a963dfc3d2534ab36e16274c51b251f0aa9d5e6e4cdfab4504c",
+    "run_pipeline.py": "e8ba3c4a4d6dc85029f0addc50c878e82c7e77d7f148916c6fb7932f3a58605f"
+  },
+  "outputs": {
+    "audit_summary.csv": "a8fdb4b0c9d7dede7db9af975d9abf3878e62c0ebac3e9d6f79e7b66f501831b",
+    "audit_summary.json": "bacee74dffb1322e95f5180b5b6fb25cd2d701e0c0a2a2a3854bda41036b31d8",
+    "coverage_sensitivity.csv": "4abfce793c367c2112b50fe5e0c2ef3bd5f58c249dae89f2856584f40983825c",
+    "flag_counts.csv": "28b54459af53662e45482eedea4bed03009cf9f2640acb62a02e568af6839ca4",
+    "gwas_audit.png": "56e7cd3e8fed412ef6b7ea09493c1adc87c9885c9ec4bcde733c1a7aee2eee88",
+    "gwas_audit.svg": "352e1fd754b34b31bb610d1362be4a92c86684699c0aa1f7429746f7ea2e1bab",
+    "metadata_readiness.csv": "82dbf8cf32685ee1ce2fc142c2e934aaf9650363a91ee7a773287c7d2bb0874e",
+    "source_top20_rows.tsv": "7b209e47189f3ae936253c3d09b40bebfd30339b564cbf361fe6f727b95fe0a1",
+    "stakeholder_report.md": "0148d7f5ac6d71737a6849c412401c0f194b630ff05443b5307c4862397d365f",
+    "threshold_sensitivity.csv": "40c5640905ab0e37d894ae97fdb07d67b2632aff5c0b85ca292470cd8929e0aa",
+    "variant_audit.csv.gz": "1c4d66ffc3edf6b473e253885045c99500ce048b4f3c4ed6229397f898129142"
+  },
+  "signature": "36ec59054aa2ea868b49a4eb8fd873d9a5971cd85e54bca01a0eb069658871af",
+  "status": "validated"
+}

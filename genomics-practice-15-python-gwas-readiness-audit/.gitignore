@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+rerun_outputs/
+data/rebuilt_subset.tsv.gz
+.DS_Store

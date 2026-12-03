@@ -1,0 +1,5 @@
+minimum_n_threshold,rows_below_threshold
+100000,5191
+150000,6812
+200000,12127
+250000,97029

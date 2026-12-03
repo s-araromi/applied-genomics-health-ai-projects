@@ -1,0 +1,6 @@
+{
+  "wald_log10_tolerance": 0.1,
+  "minimum_variant_n": 200000,
+  "frequency_semantics": "HapMap CEU reference frequency, not study EAF",
+  "policy": "Numerical failures excluded; other flags require review without changing source values"
+}

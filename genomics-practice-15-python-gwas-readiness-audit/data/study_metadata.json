@@ -1,0 +1,13 @@
+{
+  "trait": {"status":"verified","value":"Body mass index","evidence":"GIANT 2015 BMI release page; Locke et al., DOI 10.1038/nature14177"},
+  "release": {"status":"verified","value":"GIANT 2015 BMI European-ancestry file SNP_gwas_mc_merge_nogc.tbl.uniq.gz","evidence":"Provider release page link labelled BMI EUR Ancestry"},
+  "ancestry_description": {"status":"verified","value":"European ancestry, as labelled by provider","evidence":"Provider release page link 178; not inferred from nationality or this file"},
+  "assembly": {"status":"verified","value":"hg19 / GRCh37 context","evidence":"Provider 2012–2015 data dictionary describes hg19 positive-strand alleles; no positions supplied in this file"},
+  "effect_allele_definition": {"status":"verified","value":"A1 is effect allele; A2 other allele","evidence":"Provider dictionary states first allele is effect allele when beta is supplied"},
+  "effect_unit": {"status":"unresolved","value":"Source beta; exact transformed-phenotype unit not established in retrieved dictionary","evidence":"Dictionary labels b as beta; no silent conversion to odds ratio or raw BMI units"},
+  "pvalue_gc_status": {"status":"unresolved","value":"General dictionary describes genomic-control correction; filename contains nogc","evidence":"Conflict is retained; no assertion that p must equal the unadjusted Wald calculation"},
+  "coordinates": {"status":"missing","value":"No chromosome or position columns","evidence":"Original eight-column header"},
+  "study_effect_allele_frequency": {"status":"missing","value":"Not supplied; Freq1.Hapmap is HapMap CEU reference frequency","evidence":"Provider dictionary and public-release statement withholding study allele frequencies"},
+  "imputation_quality": {"status":"missing","value":"No per-variant INFO/R2 field","evidence":"Original eight-column header"},
+  "per_variant_sample_size": {"status":"unresolved","value":"Positive source N values retained exactly; some are fractional","evidence":"Dictionary calls N number of observations, but fractional values require clarification before treating as literal participant counts or deriving effective sample sizes"}
+}

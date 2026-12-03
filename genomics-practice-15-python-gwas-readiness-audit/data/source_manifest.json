@@ -1,0 +1,21 @@
+{
+  "status": "validated",
+  "dataset": "GIANT 2015 BMI European ancestry summary statistics",
+  "publication_doi": "10.1038/nature14177",
+  "pubmed": "25673413",
+  "release": "2015 European-ancestry download; exact file hashes identify retrieved snapshot",
+  "record_url": "https://giant-consortium.web.broadinstitute.org/index.php/GIANT_consortium_data_files#GWAS_Anthropometric_2015_BMI",
+  "source_url": "https://giant-consortium.web.broadinstitute.org/images/1/15/SNP_gwas_mc_merge_nogc.tbl.uniq.gz",
+  "full_source_sha256": "ddca3b30985e3428f4762f8e8aadd385504627b9b825cff1ecdc4a5e2e358b44",
+  "full_source_bytes": 35869809,
+  "full_source_records": 2554637,
+  "subset_file": "giant_bmi_first100000.tsv.gz",
+  "subset_sha256": "6f9d755fd3be32c745e465b4596b4c1d0a726ebfa2a524f6dd8fe94b2e7ec47c",
+  "subset_bytes": 1391652,
+  "selection": "Header plus first 100000 data rows in original source order; original text unchanged; deterministic gzip mtime=0; no effect/p-value filtering",
+  "descriptor_url": "https://giant-consortium.web.broadinstitute.org/images/b/b9/Data_File_Description_2012-2015_GIANT_GWAS_Summary_Statistics.docx",
+  "descriptor_sha256": "82dd62cc6bf5abdd1fb069794d11e674a314c2de28380df568fb70961fc3d607",
+  "verified_on": "2026-11-23",
+  "active_status": "Provider release page, data file and dictionary accessible; no withdrawal or suppression notice for this 2015 file observed",
+  "usage_terms": "Provider explicitly releases summary data for variant/locus examination and requests citation of Locke et al. (2015); no standardized CC license asserted"
+}
