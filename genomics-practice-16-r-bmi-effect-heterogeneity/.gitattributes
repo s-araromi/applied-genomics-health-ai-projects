@@ -1,0 +1,5 @@
+*.gz binary
+*.svg binary
+*.R text eol=lf
+*.py text eol=lf
+*.csv text eol=lf

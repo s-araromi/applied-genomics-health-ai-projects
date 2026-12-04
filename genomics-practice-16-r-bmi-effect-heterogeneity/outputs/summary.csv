@@ -1,0 +1,12 @@
+"metric","value"
+"men_subset_rows",1e+05
+"women_subset_rows",99937
+"eligible",84344
+"status_missing_women",63
+"status_palindromic",15593
+"status_eligible_exact",84344
+"nominal_p_lt_005",2329
+"BH_lt_alpha",0
+"rounding_robust_BH_lt_alpha",0
+"minimum_difference_p",5.93545832581464e-05
+"high_coverage_variants",2829

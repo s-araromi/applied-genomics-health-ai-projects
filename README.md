@@ -45,6 +45,7 @@ reproducible code, results, interpretation, and limitations.
 | 13 | [Single-cell PBMC cluster stability](genomics-practice-13-python-single-cell-cluster-stability/) | Python | 10x Genomics PBMC3k, Cell Ranger 1.1.0 | Sparse counts, barcode QC, variable genes, PCA, clustering sensitivity, marker summaries, and subsample stability |
 | 14 | [Censoring-aware heart-failure survival analysis](genomics-practice-14-r-heart-failure-survival/) | R | UCI Heart Failure Clinical Records, dataset 519 | Cox modelling, right censoring, IPCW scoring, repeated validation, conditional bootstrap comparisons, calibration and PH diagnostics |
 | 15 | [GWAS summary-statistic readiness audit](genomics-practice-15-python-gwas-readiness-audit/) | Python | GIANT 2015 BMI European-ancestry summary statistics; disclosed 100,000-row subset | Precision-aware numerical validation, allele/metadata review, source hashing, configurable thresholds, resumable workflow, integrity receipts and stakeholder reporting |
+| 16 | [Sex-stratified BMI effect heterogeneity](genomics-practice-16-r-bmi-effect-heterogeneity/) | R | GIANT 2015 BMI Men Only and Women Only; disclosed matched subset | Allele harmonization, effect contrasts, BH adjustment, covariance and precision sensitivity, descriptive synthesis, integrity receipts, independent verification and stakeholder reporting |
 
 ## Repository organization
 
@@ -59,18 +60,18 @@ instructions, results, and relevant output files.
 
 ## Getting started
 
-Project 15 uses Python 3.12 and the exact dependencies in requirements.txt.
-The bundled genuine GIANT subset supports offline analysis. A read-only plan
-and output-integrity checks make workflow execution reviewable.
+Project 16 uses R >=4.3 and Python >=3.10 with base/standard libraries.
+The bundled genuine GIANT subset supports offline analysis.
 
 ```bash
-cd genomics-practice-15-python-gwas-readiness-audit
-python3 -m venv .venv
-source .venv/bin/activate
-python3 -m pip install -r requirements.txt
-python3 run_pipeline.py --dry-run
-python3 run_pipeline.py
+cd genomics-practice-16-r-bmi-effect-heterogeneity
+python3 retrieve_data.py --verify
+Rscript run_pipeline.R --dry-run
+Rscript run_pipeline.R --force
+Rscript tests/test_analysis.R
+Rscript tests/test_workflow.R
 python3 -m unittest discover -s tests -v
+python3 verify_results.py
 ```
 
 ## Data ethics and reproducibility
