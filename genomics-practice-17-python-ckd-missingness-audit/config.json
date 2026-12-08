@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    20261207,
+    20261208
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "C": [
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "threshold": 0.5,
+  "permutations": 10,
+  "bootstrap": 1000
+}

@@ -1,0 +1,11 @@
+{
+  "rows": 400,
+  "CKD": 250,
+  "nonCKD": 150,
+  "corrected_outcome_strings": 2,
+  "duplicate_predictor_rows": 0,
+  "complete_panel": 215,
+  "incomplete_panel": 185,
+  "age_min": 2.0,
+  "age_max": 90.0
+}

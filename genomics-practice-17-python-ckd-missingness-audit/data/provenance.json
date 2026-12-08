@@ -1,0 +1,13 @@
+{
+  "dataset": "UCI Chronic Kidney Disease",
+  "uci_id": 336,
+  "doi": "10.24432/C5G020",
+  "verified_date": "2026-12-07",
+  "source_url": "https://archive.ics.uci.edu/static/public/336/data.csv",
+  "metadata_url": "https://archive.ics.uci.edu/api/dataset?id=336",
+  "source_sha256": "0eeea8d17f5ad8792d854999d6ddf1602ec4e116616f6ccdfdaef0ba8109e694",
+  "metadata_sha256": "e30f1f6e3dae91c6924c6b2cdbdc9bda213680e552adc16146c72f9fd2bd7522",
+  "selection": "All 400 released rows; 11 declared numeric predictors; no row exclusions",
+  "license": "CC BY 4.0",
+  "status": "Dataset page and CSV active; no withdrawal or suppression notice observed"
+}

@@ -1,0 +1,39 @@
+{
+  "identity": {
+    "inputs": {
+      "analysis.py": "69c4646efc749f57a7931845ce5a6b6a83d5ea1c99f26e6c5258a29938a2e6ab",
+      "run_pipeline.py": "d3a83ff6765903d783908d1ecabbdd8f809361d44bd13899a389ebd83a7bf958",
+      "retrieve_data.py": "8a3c96ef52e3d010097a75e8287a8219d67625c94c6572a91a1f949d984445d6",
+      "config.json": "0d10919942b1a133e9d07409a2e876b0e58f8ef1e6d647bb4d46b266d6e42c56",
+      "requirements.txt": "e6c47d8b78bbbca6c503bfdac0debaafb2bdaa3324971a566ee81c0799ed48b6",
+      "data/uci336.csv": "0eeea8d17f5ad8792d854999d6ddf1602ec4e116616f6ccdfdaef0ba8109e694",
+      "data/uci_metadata.json": "e30f1f6e3dae91c6924c6b2cdbdc9bda213680e552adc16146c72f9fd2bd7522",
+      "data/provenance.json": "ddad763f353f76234bc0f4b5364331f40d28d289c6844f06b896ce20ac290636"
+    },
+    "python": "3.12.15",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "joblib": "1.5.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "outputs": {
+    "split_audit.csv": "ceaaddcbe7cd6ef6987eb7a5233072bad58c4248f72542cba71a1e41999689ff",
+    "permutation_importance.csv": "6fd9b0e76f28632db176b2ff2cc8afbc10a0cb231fdd8289aabe8722045d6e99",
+    "audit.png": "2134991b363f17492e3a8b2f0e27bc6aae9e398ff6e8c995058c15dd5fdb4e81",
+    "quality_summary.json": "a1f2b5bf3ec597f5d9e74ec4384a68f0cac3112c091349d4b5afb1aa9546de9e",
+    "predictions.csv": "049ce406929aad09ac98e80ddc1587a3f5b00b51c7950233eddbb1b8b0327a5b",
+    "tuning.csv": "91b3d2d9465e6e606361397b8141fd06c7292da58d7bcf76833d13d39a34265f",
+    "subgroup_metrics.csv": "cd07f47746b3b9912097a110c95cf478339c2ad62fd6364687d789ad13da354e",
+    "conditional_intervals.csv": "07a201ceb9ed5830d90e42b57fc08ba96be7f114078fbf3e8e75a284d4fe57e6",
+    "repeat_metrics.csv": "f87f55f9b0e7f2ac8d4bfd3517c310249933bd22016b0a42c89a07f6ff4f8f3f",
+    "fold_metrics.csv": "cf78f73135ec56d0ec69f7893ffdcf3f6c7bc62f02a3c9eb35bb1166e1ac0b1f",
+    "environment.json": "c3c8dbd54f89618c0fcb3c5a7aa366cf0aca9a988132dff51997a364a51d2a88",
+    "data_quality.csv": "1aa2199a7dd6db90416b813ce6845511df382b71a982e780ccda7b6ad2e0dfce",
+    "STAKEHOLDER_REPORT.md": "308f941b4fe509da1cd72f824965a4787ea368e8ae31a8d006c856180248a2d5"
+  }
+}

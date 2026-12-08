@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "analysis.py": "69c4646efc749f57a7931845ce5a6b6a83d5ea1c99f26e6c5258a29938a2e6ab",
+    "run_pipeline.py": "d3a83ff6765903d783908d1ecabbdd8f809361d44bd13899a389ebd83a7bf958",
+    "retrieve_data.py": "8a3c96ef52e3d010097a75e8287a8219d67625c94c6572a91a1f949d984445d6",
+    "config.json": "0d10919942b1a133e9d07409a2e876b0e58f8ef1e6d647bb4d46b266d6e42c56",
+    "requirements.txt": "e6c47d8b78bbbca6c503bfdac0debaafb2bdaa3324971a566ee81c0799ed48b6",
+    "data/uci336.csv": "0eeea8d17f5ad8792d854999d6ddf1602ec4e116616f6ccdfdaef0ba8109e694",
+    "data/uci_metadata.json": "e30f1f6e3dae91c6924c6b2cdbdc9bda213680e552adc16146c72f9fd2bd7522",
+    "data/provenance.json": "ddad763f353f76234bc0f4b5364331f40d28d289c6844f06b896ce20ac290636"
+  },
+  "python": "3.12.15",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  }
+}
