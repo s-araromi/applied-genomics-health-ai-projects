@@ -47,6 +47,7 @@ reproducible code, results, interpretation, and limitations.
 | 15 | [GWAS summary-statistic readiness audit](genomics-practice-15-python-gwas-readiness-audit/) | Python | GIANT 2015 BMI European-ancestry summary statistics; disclosed 100,000-row subset | Precision-aware numerical validation, allele/metadata review, source hashing, configurable thresholds, resumable workflow, integrity receipts and stakeholder reporting |
 | 16 | [Sex-stratified BMI effect heterogeneity](genomics-practice-16-r-bmi-effect-heterogeneity/) | R | GIANT 2015 BMI Men Only and Women Only; disclosed matched subset | Allele harmonization, effect contrasts, BH adjustment, covariance and precision sensitivity, descriptive synthesis, integrity receipts, independent verification and stakeholder reporting |
 | 17 | [Kidney-disease classification and missingness audit](genomics-practice-17-python-ckd-missingness-audit/) | Python | UCI Chronic Kidney Disease, dataset 336; all 400 released records | Group-aware nested validation, calibrated classification, missingness-only comparator, diagnostic-proxy ablation, subgroup assessment, held-out importance, conditional intervals and integrity receipts |
+| 18 | [Population-specific LD at the FTO region](genomics-practice-18-r-fto-ld-portability/) | R | 1000 Genomes Phase 3 integrated v5a, GRCh37; ten named SNVs and all 2,504 samples | Phased VCF validation, stratified haplotype LD, paired-person intervals, tagging sensitivity, pooled-D decomposition, independent verification and integrity receipts |
 
 ## Repository organization
 
@@ -61,18 +62,17 @@ instructions, results, and relevant output files.
 
 ## Getting started
 
-Project 17 uses Python 3.12 and the pinned dependencies in requirements.txt.
-The bundled full UCI release supports offline reproduction.
+Project 18 uses R >=4.3 with base/recommended packages and Python >=3.10
+standard library for independent verification. The bundled genuine reference
+subset supports offline analysis.
 
 ```bash
-cd genomics-practice-17-python-ckd-missingness-audit
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python run_pipeline.py --dry-run
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run_pipeline.py --force
-python -m unittest discover -s tests -v
-python verify_results.py
+cd genomics-practice-18-r-fto-ld-portability
+Rscript run_pipeline.R --dry-run
+Rscript run_pipeline.R --force
+Rscript tests/test_analysis.R
+Rscript tests/test_workflow.R
+python3 verify_results.py
 ```
 
 ## Data ethics and reproducibility

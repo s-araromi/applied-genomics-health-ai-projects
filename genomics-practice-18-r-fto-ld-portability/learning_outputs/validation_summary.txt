@@ -1,0 +1,4 @@
+All 45 hands-on r-squared estimates match the verified reference within 1e-12.
+Maximum absolute difference: 9.992007e-16
+Sample counts, interval bounds, threshold flags and group summaries passed.
+Bootstrap interval endpoints were not required to match: the workflows use different random seeds.

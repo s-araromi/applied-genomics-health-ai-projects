@@ -1,0 +1,27 @@
+{
+  "source_release": "20130502 Phase 3 integrated v5a; GRCh37",
+  "source_vcf": "https://1000genomes.s3.amazonaws.com/release/20130502/ALL.chr16.phase3_shapeit2_mvncall_integrated_v5a.20130502.genotypes.vcf.gz",
+  "source_index": "https://1000genomes.s3.amazonaws.com/release/20130502/ALL.chr16.phase3_shapeit2_mvncall_integrated_v5a.20130502.genotypes.vcf.gz.tbi",
+  "source_panel": "https://1000genomes.s3.amazonaws.com/release/20130502/integrated_call_samples_v3.20130502.ALL.panel",
+  "source_vcf_sha256": "59ce6190ce2f6796c3828bd2a37951a1bdb5a549226660f4ff4d81129f8f85bb",
+  "source_index_sha256": "7407cd5dd354f6d54128863f7fba1a64a6a36b47322ca39457549d10111e68e4",
+  "subset_sha256": {
+    "fto.vcf.gz": "d794c42c0b5ea7081c97fe13bd0e3d3f2615ef023046e634bbf77195bd0917fd",
+    "samples.panel": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858"
+  },
+  "verified_date": "2026-12-14",
+  "selection": "10 prespecified named biallelic SNVs at FTO within GRCh37 chr16:53780000-53860000; all 2504 source samples; original VCF header and selected text rows",
+  "markers": [
+    "rs1121980",
+    "rs1421085",
+    "rs1558902",
+    "rs17817449",
+    "rs3751812",
+    "rs7202116",
+    "rs8050136",
+    "rs9930506",
+    "rs9939609",
+    "rs9941349"
+  ],
+  "license_or_usage": "1000 Genomes without embargo; cite source and comply with IGSR/EMBL-EBI terms; no CC license asserted"
+}

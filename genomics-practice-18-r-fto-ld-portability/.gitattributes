@@ -1,0 +1,6 @@
+*.R text eol=lf
+*.py text eol=lf
+*.csv text eol=lf
+*.gz binary
+*.svg binary
+data/samples.panel -text whitespace=cr-at-eol,-blank-at-eol

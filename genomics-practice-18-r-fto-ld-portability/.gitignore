@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.Rhistory
+.RData
+.stage-*/
+data/.retrieve-*/
+.DS_Store
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
